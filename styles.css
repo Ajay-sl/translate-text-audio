@@ -1,0 +1,71 @@
+#inline-translator-toolbar {
+  position: absolute;
+  z-index: 2147483647; /* Max z-index */
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #1e1e1e;
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #fff;
+  border: 1px solid #333;
+}
+
+#inline-translator-toolbar select,
+#inline-translator-toolbar button {
+  background: #2d2d2d;
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  transition: background 0.2s;
+  box-sizing: border-box;
+  margin: 0;
+  line-height: normal;
+}
+
+#inline-translator-toolbar select:focus,
+#inline-translator-toolbar button:focus {
+  border-color: #666;
+}
+
+#inline-translator-toolbar button:hover {
+  background: #3d3d3d;
+}
+
+#inline-translator-toolbar button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+#inline-translator-btn-translate {
+  background-color: #2563eb !important; /* blue */
+  border-color: #1d4ed8 !important;
+  font-weight: 500;
+}
+
+#inline-translator-btn-translate:hover {
+  background-color: #1d4ed8 !important;
+}
+
+#inline-translator-btn-speak {
+  font-size: 16px;
+  padding: 4px 8px;
+}
+
+#inline-translator-btn-close {
+  background: transparent !important;
+  border: none !important;
+  padding: 4px !important;
+  font-size: 16px;
+  color: #aaa;
+}
+
+#inline-translator-btn-close:hover {
+  color: #fff;
+}

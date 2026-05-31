@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Inline Translator + Speech",
+  "version": "1.0",
+  "description": "Select text on any webpage to translate inline and listen to speech.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://api.mymemory.translated.net/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "css": ["styles.css"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Inline Translator + Speech"
+  }
+}
